@@ -172,4 +172,3 @@ Full Stack Web Development Intern
 
 ---
 
-### ✅ Ready for Internship Submission 🚀
