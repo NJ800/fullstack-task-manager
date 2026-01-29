@@ -1,0 +1,178 @@
+/* ================================
+   Shared Card Styles
+================================ */
+.container,
+.dashboard-container {
+  background: #ffffff;
+  width: 380px;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2);
+}
+
+/* Wider dashboard */
+.dashboard-container {
+  width: 440px;
+  text-align: center;
+}
+
+/* ================================
+   Headings
+================================ */
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #111827;
+  font-weight: 700;
+}
+
+/* ================================
+   Forms & Inputs
+================================ */
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+input {
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  font-size: 14px;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+input:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.2);
+}
+
+/* ================================
+   Buttons
+================================ */
+button {
+  padding: 12px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s, background 0.2s;
+}
+
+button:hover {
+  background: #5a67d8;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+button:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+/* ================================
+   Auth Links
+================================ */
+.link {
+  text-align: center;
+  margin-top: 14px;
+  font-size: 14px;
+}
+
+.link a {
+  color: #667eea;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.link a:hover {
+  text-decoration: underline;
+}
+
+/* ================================
+   Messages (Success / Error)
+================================ */
+.message {
+  text-align: center;
+  margin-bottom: 14px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #16a34a;
+}
+
+/* ================================
+   Dashboard Task Input
+================================ */
+.task-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.task-input input {
+  flex: 1;
+  margin-bottom: 0;
+}
+
+/* ================================
+   Task List
+================================ */
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 18px 0;
+}
+
+.task-list li {
+  background: #f9fafb;
+  padding: 12px 14px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.task-list li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Delete button */
+.task-list button {
+  background: none;
+  color: #ef4444;
+  font-size: 16px;
+  padding: 4px 8px;
+  box-shadow: none;
+}
+
+.task-list button:hover {
+  background: rgba(239, 68, 68, 0.1);
+}
+
+/* ================================
+   Empty State
+================================ */
+.empty {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* ================================
+   Logout Button
+================================ */
+.logout-btn {
+  margin-top: 18px;
+  background: #ef4444;
+}
+
+.logout-btn:hover {
+  background: #dc2626;
+}
